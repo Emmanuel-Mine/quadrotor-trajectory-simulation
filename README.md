@@ -2,6 +2,8 @@
 
 I implemented a 3D quadrotor dynamics model and a feedback controller in Python through **The Build Fellowship**. The project starts with a physical question: given four rotor speeds, how will the quadrotor move? It then reverses that question: given a desired motion, what should the rotors do?
 
+**[Run the interactive simulator](https://emmanuel-agboro-quadrotor-simulator.familiarcookie32.chatgpt.site)**
+
 ![Animated quadrotor traveling along the trajectory computed from the notebook’s constant-input example](media/quadrotor-flight.gif)
 
 *Five seconds of simulated motion from the 3D dynamics notebook. I recreated this visualization from the notebook’s constant rotor inputs and initial conditions, with the drone marker enlarged for visibility.*
@@ -27,3 +29,5 @@ The notebooks use quadrotor simulation classes, a K3D renderer, and rotation uti
 **Emmanuel Agboro** · The Build Fellowship · Mentored by Roy Vorster · May 2025
 
 [View the fellowship certificate](build-fellowship-certificate.png)
+
+[Check out my other projects](https://emmanuel-agboro-homepage-draft.familiarcookie32.chatgpt.site/engineering) on my personal website.
